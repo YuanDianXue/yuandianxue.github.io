@@ -2,7 +2,8 @@
 
 Official public website: https://yuandianxue.github.io/
 
-- [The Civilization Bubble](https://yuandianxue.github.io/essays/the-civilization-bubble/)
+- [The Civilization Bubble — English](https://yuandianxue.github.io/essays/the-civilization-bubble/)
+- [《文明泡沫：AI技术革命撕碎了什么？》— 中文原稿](https://yuandianxue.github.io/essays/the-civilization-bubble/zh/)
 - [Public theoretical texts](https://github.com/YuanDianXue/yuandianxue-originology)
 - [AI research](https://github.com/YuanDianXue/origin-ai-protocol)
 
