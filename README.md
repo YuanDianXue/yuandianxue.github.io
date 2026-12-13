@@ -2,6 +2,7 @@
 
 Official public website: https://yuandianxue.github.io/
 
+- [《文明泡沫（续）：反过来看为什么AI技术的革命撕碎了文明泡沫》— 中文原稿](https://yuandianxue.github.io/essays/the-civilization-bubble-2/zh/) · [PDF](https://github.com/YuanDianXue/yuandianxue-originology/raw/141f806cebb86b67a01bab3590ffd7d0397c8623/%E6%96%87%E6%98%8E%E6%B3%A1%E6%B2%AB%EF%BC%88%E7%BB%AD%EF%BC%89_2026-12-13.pdf) · `2026-12-13T17:20:42+08:00`
 - [The Civilization Bubble — English](https://yuandianxue.github.io/essays/the-civilization-bubble/)
 - [《文明泡沫：AI技术革命撕碎了什么？》— 中文原稿](https://yuandianxue.github.io/essays/the-civilization-bubble/zh/)
 - [Text catalogue / 原点学文本目录](https://yuandianxue.github.io/foundations/)
