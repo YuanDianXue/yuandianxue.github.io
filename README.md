@@ -2,6 +2,8 @@
 
 Official public website: https://yuandianxue.github.io/
 
+- [很多问题，本身就已经是回答，甚至是对抗了——从原点学看待问题与回答]( https://yuandianxue.github.io/essays/questions-and-answers/zh/) — 中文原稿 · `2026-12-17`
+
 - [AI危机爆发：只需要AI百分之两百执行人类的任务 — 中文原稿](https://yuandianxue.github.io/essays/ai-200-percent-execution/zh/) · `2026-12-16`
 
 - [当人类开始纠正 AI，谁来纠正人类？— 中文原稿](https://yuandianxue.github.io/essays/ai-loss-of-control/zh/) · `2026-12-15`
