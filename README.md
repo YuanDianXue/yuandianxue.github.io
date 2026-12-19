@@ -4,6 +4,7 @@ Official public website: https://yuandianxue.github.io/
 
 ## 思想文稿 · 中文原稿
 
+- 10 [“爱”如何变为伤害](https://yuandianxue.github.io/essays/how-love-becomes-harm/zh/) · `2026-12-19`
 - 09 [很多对立的本质究竟是什么？](https://yuandianxue.github.io/essays/the-nature-of-opposition/zh/) · `2026-12-18`
 - 08 [很多问题，本身就已经是回答，甚至是对抗了——从原点学看待问题与回答](https://yuandianxue.github.io/essays/questions-and-answers/zh/) · `2026-12-17`
 - 07 [从宏大叙事到文明泡沫](https://yuandianxue.github.io/essays/from-grand-narrative-to-civilization-bubble/zh/) · `2026-12-17`
