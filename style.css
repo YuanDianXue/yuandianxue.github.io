@@ -3,3 +3,20 @@
 
 /* Bilingual text catalogue */
 .catalog-zh{display:block;font-family:"Noto Serif CJK SC","Songti SC","SimSun","Microsoft YaHei",serif;font-size:.69em;font-weight:400;line-height:1.65;letter-spacing:0;color:var(--muted);margin-top:5px}.catalogue .hero{max-width:930px}.catalogue .hero h1 .catalog-zh{font-size:.48em}.catalog-original{font-family:"Noto Serif CJK SC","Songti SC","SimSun","Microsoft YaHei",serif;line-height:1.9;font-size:16px;color:#51544e;overflow-wrap:anywhere}.catalog-nav{display:flex;flex-wrap:wrap;gap:12px 22px;font:14px/1.7 Arial,"Microsoft YaHei",sans-serif;margin-top:26px}.catalog-group{scroll-margin-top:16px}.catalog-rows{border-top:1px solid var(--line)}.catalog-entry{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:30px;padding:24px 0;border-bottom:1px solid var(--line)}.catalog-entry h3{font-size:24px;margin:0 0 10px}.catalog-entry p{margin:8px 0}.catalog-entry h3 a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px}.catalog-num{font-family:Arial,sans-serif;font-size:14px;color:var(--muted);margin-right:5px}.catalog-state{display:flex;flex-direction:column;gap:6px;font:14px/1.6 Arial,"Microsoft YaHei",sans-serif;color:var(--muted);padding-top:5px}.catalog-state a,.catalog-link{font:14px/1.6 Arial,"Microsoft YaHei",sans-serif}.catalog-link{margin-top:12px}@media(max-width:660px){.catalog-entry{grid-template-columns:1fr;gap:6px}.catalog-state{padding-top:0}.catalog-entry h3{font-size:22px}.catalog-original{font-size:16px}.catalogue .hero h1{font-size:40px}}
+
+/* Reading paths and related works */
+.reading-paths,.read-on{font:16px/1.75 Arial,"PingFang SC","Microsoft YaHei",sans-serif;border-color:var(--line)}
+.reading-paths{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:38px}
+.reading-paths .kicker,.read-on .kicker{margin-bottom:10px}
+.reading-path{display:flex;align-items:baseline;gap:0 24px;padding:5px 0}
+.reading-path strong{flex:0 0 6em;font-weight:600}
+.reading-path ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:0;gap:6px 0}
+.reading-path li:not(:last-child)::after{content:"→";color:var(--muted);margin:0 .75em}
+.read-on{border-top:1px solid var(--line);padding-top:22px;margin-top:40px}
+.read-on a{display:block;width:fit-content;max-width:100%;margin:6px 0;overflow-wrap:anywhere}
+.read-on + .article-note{margin-top:22px}
+@media(max-width:640px){
+  .reading-path{display:block;padding:8px 0}
+  .reading-path ul{margin-top:4px}
+  .reading-path li:not(:last-child)::after{margin:0 .45em}
+}
