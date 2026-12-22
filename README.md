@@ -2,6 +2,8 @@
 
 Official public website: https://yuandianxue.github.io/
 
+**[全部文稿 / Catalogue](https://yuandianxue.github.io/catalogue/)** · [理论目录及公开边界](https://yuandianxue.github.io/foundations/)
+
 ## 底层文稿 · 更新公告
 
 - [《人为人》12月作者精修版](https://yuandianxue.github.io/#being-human-20261222) · `2026-12-22` · [PDF（80 页）](https://github.com/YuanDianXue/yuandianxue-originology/raw/main/%E3%80%8A%E4%BA%BA%E4%B8%BA%E4%BA%BA%E3%80%8B12%E6%9C%88%E4%BD%9C%E8%80%85%E7%B2%BE%E4%BF%AE%E7%89%88.pdf) · [原冻结版](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/01%E3%80%8A%E4%BA%BA%E4%B8%BA%E4%BA%BA%E3%80%8B%E5%BA%95%E5%B1%82%E6%96%87%E7%A8%BF%20%E4%BD%9C%E8%80%85%E5%AE%9A%E7%A8%BF%E7%89%88%202026-02-21.pdf)
