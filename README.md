@@ -10,6 +10,7 @@ Official public website: https://yuandianxue.github.io/
 
 ## 思想文稿 · 中文原稿
 
+- 13 [原点学核心概念详解（一）：什么是“原点”？](https://yuandianxue.github.io/essays/what-is-origin/zh/) · `2026-12-24`
 - 12 [原点学案例示范（微观、宏观、当下）](https://yuandianxue.github.io/essays/originology-in-practice/zh/) · `2026-12-23`
 - 特别章 [元理论的表达边界：思想披露、主动留白与自我保护](https://yuandianxue.github.io/essays/the-limits-of-expression-in-meta-theory/zh/) · `2026-12-21`
 - 11 [原点学：重新解释这个世界为什么是现在这个样子](https://yuandianxue.github.io/essays/why-the-world-is-as-it-is/zh/) · `2026-12-21` · [PDF](https://github.com/YuanDianXue/yuandianxue-originology/raw/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E9%87%8D%E6%96%B0%E8%A7%A3%E9%87%8A%E8%BF%99%E4%B8%AA%E4%B8%96%E7%95%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%98%AF%E7%8E%B0%E5%9C%A8%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90.pdf)
